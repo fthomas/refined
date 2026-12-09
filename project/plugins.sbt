@@ -20,7 +20,7 @@ addSbtPlugin("org.scala-native" % "sbt-scala-native" % "0.5.13")
 
 addSbtPlugin("org.scalameta" % "sbt-scalafmt" % "2.6.2")
 
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 addSbtPlugin("org.typelevel" % "sbt-typelevel-mergify" % "0.8.7")
 
